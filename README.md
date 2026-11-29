@@ -16,7 +16,7 @@ CDN 根：`https://cdn.jsdmirror.com/gh/Nowjumpboy/obsidian-img-03@main`
 |---|---|---|---|
 | 01 | `Nowjumpboy/obsidian-img` | 只读冻结 | 2026-01 及更早笔记图片（约 8.51 GB） |
 | 02 | `Nowjumpboy/obsidian-img-2027` | 只读冻结 | 2023 及 2024–2026 工作笔记图片（约 5.57 GB） |
-| 03 | `Nowjumpboy/obsidian-img-03` | **活跃** | 2022 年工作笔记图片 + 此后全部新增图片 |
+| 03 | `Nowjumpboy/obsidian-img-03` | **活跃** | 2017–2022 年工作笔记图片（含跨年引用） + 此后全部新增图片 |
 | 04 | `Nowjumpboy/obsidian-img-04` | 未创建 | 本库接近 4.5 GB 时启用 |
 
 > 02 号库名字带 2027 属历史遗留：CDN 的 `/gh/OWNER/REPO@main/` 路径不跟随仓库改名，
@@ -35,3 +35,12 @@ CDN 根：`https://cdn.jsdmirror.com/gh/Nowjumpboy/obsidian-img-03@main`
 | PicGo（Obsidian 粘贴自动上传） | `%APPDATA%\picgo\data.json` | `picBed.github.repo` + `customUrl` |
 | Obsidian `image-upload-toolkit` | `E:\work-notes\.obsidian\plugins\image-upload-toolkit\data.json` | `githubSetting.repositoryName` |
 | 批量脚本 | 各工作区脚本 | 从 `imgbed_config.json` 读 `active_repo`，写入前校验不在 `readonly_repos` |
+
+## 2017–2022 历史批次记录（2026-11-29）
+
+- 2022 批次：1,756 张 / 0.324 GB；2021 及更早批次：约 15,116 张 / 1.011 GB，合计活跃库约 1.33 GB。
+- **路径年月 = 链接里引用的年月，不等于笔记所在年份**：例如 2018 年笔记引用 2019-01 的图、
+  2020 年笔记引用 2022-06/09 的图、2021 年笔记引用 2022-10 的图，均按引用年月归档。
+- 跨年引用统一由「笔记所在年份」的批次上传，替换链接时对全库做幂等扫描，不会漏改。
+- 340 个原始坏链（多为 2018-12 / 2019-01 的 `IMG_*.jpg` 外链照片，本地无实体文件）保留原引用，未编造图片。
+- 6 个 `spacer.gif` 用标准 43 字节透明 GIF 补齐。
